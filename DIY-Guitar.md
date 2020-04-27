@@ -17,6 +17,6 @@ Older GuitarFreaks/Gitadora guitar controllers for use with the Deluxe machines 
 | ---- | ----- | ----------- | -------- |
 | Accelerometer | STMicroelectronics | [LIS3LV02DL](https://www.st.com/resource/en/datasheet/lis3lv02dl.pdf) | 1 |
 | Buttons | Sanwa | OBSP-28K-BR-F | 2 |
-| Buttons | Sanwa | BSP-28K-BR-T | 3 |
+| Buttons | Sanwa | OBSP-28K-BR-T | 3 |
 | Motor | Tsukasa | [TG-87A](https://www.tsukasa-d.co.jp/dcms_media/other/tg-87.pdf) | 1 |
 | Photoelectic Sensor | Omron | [EE-SX3239-P2](https://omronfs.omron.com/en_US/ecb/products/pdf/en-ee_sx3239_p2_4239_p2.pdf) | 2 |
