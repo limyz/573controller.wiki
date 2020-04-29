@@ -1,5 +1,5 @@
 # Building your guitar controller
-The actual guitar from Gitadora uses a _LIS3LV02DL_ accelerometer via I2C to obtain its position. For another alternative, using the more commonly available _ADXL345_ is recommended. It should be placed above where the neck buttons are located.
+The actual guitar from Gitadora uses a _LIS3LV02DL_ accelerometer via I2C to obtain its position. For another alternative, using the more commonly available [_ADXL345_](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL345.pdf) is recommended. It should be placed above where the neck buttons are located.
 
 Do note that _GuitarFreaks XG_ uses all 3-axis to determine if the guitar is pointing towards the screen during gameplay. [This functionality is removed after _GuitarFreaks XG3_](https://bemaniwiki.com/index.php?GITADORA#v4090da7), despite the test menu reflecting the Z-axis in its latest iteration of _Gitadora_ (Nextage as of writing).
 
