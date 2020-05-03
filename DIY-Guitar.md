@@ -1,15 +1,49 @@
 # Building your guitar controller
-The actual guitar from Gitadora uses a _LIS3LV02DL_ accelerometer via I2C to obtain its position. For another alternative, using the more commonly available [_ADXL345_](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL345.pdf) is recommended. It should be placed above where the neck buttons are located.
+## Introduction
+If you somehow ended up here, I hope you find this project useful. This wiki documents information not readily found on the Internet and attempts at some reverse engineering work done on Konami's music video game peripheral, the guitar used on _GuitarFreaks XG_ or _GITADORA_ series.
 
-Do note that _GuitarFreaks XG_ uses all 3-axis to determine if the guitar is pointing towards the screen during gameplay. [This functionality is removed after _GuitarFreaks XG3_](https://bemaniwiki.com/index.php?GITADORA#v4090da7), despite the test menu reflecting the Z-axis in its latest iteration of _Gitadora_ (Nextage as of writing).
+If you obtained the guitar directly off the machine, the wiring harness and the logic PCB can be safely omitted. It's solely used for interfacing with actual machines and is no longer required if you are interfacing the guitar with the PC as a game controller. I first twitted this board's existence in December 2018.
+
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">Gitadora 『ギタドラ』Guitarfreaks Controller I/O PCB. Interesting board but had a problem identifying IC4 (U1324AN) <a href="https://t.co/y9GSVuMfhA">pic.twitter.com/y9GSVuMfhA</a></p>&mdash; limyz (@_limyz) <a href="https://twitter.com/_limyz/status/1074048179975335936?ref_src=twsrc%5Etfw">December 15, 2018</a></blockquote>
+
+<img src="https://github.com/limyz/573controller/blob/master/images/573_board_overview_extracted.jpeg" width="500">
+
+## Accelerometer 
+The actual guitar uses a _LIS3LV02DL_ accelerometer via I2C to obtain its position. For another alternative, using the more commonly available [_ADXL345_](https://www.analog.com/media/en/technical-documentation/data-sheets/ADXL345.pdf) is recommended. It should be placed above where the neck buttons are located.
+
+<img src="https://github.com/limyz/573controller/blob/master/images/573_neck.jpeg" width="500">
+
+Do note that _GuitarFreaks XG_ uses all 3-axis to determine if the guitar is pointing towards the screen during gameplay. [This functionality is removed after _GuitarFreaks XG3_](https://bemaniwiki.com/index.php?GITADORA#v4090da7), despite the test menu reflecting the Z-axis in its latest iteration of _GITADORA_ (NEX+AGE as of writing).
 
 <img src="https://github.com/limyz/573controller/blob/master/images/573_lis3lv02dl.jpeg" width="500">
 
-For pick sensing, The actual guitar from Gitadora uses 2x EE-SX3239-P2 photosensors, one for up and other for down sensing.
+## Buttons
+<img src="https://github.com/limyz/573controller/blob/master/images/573_buttons_rear.jpeg" width="500">
 
-Older GuitarFreaks/Gitadora guitar controllers for use with the Deluxe machines additionally include a knob (6-position rotary switch for Effects Selection) and a 12V motor (Tsukasa TG-87A for vibration).
+Buttons are custom parts from Sanwa and are made to order by Konami. They are not available for purchase publicly. For an alternative replacement, Cherry or Kailh red switches best replicate this part. 2x Sanwa's OBSP-28K-BR-F buttons (Green and Yellow) have elevated grooves to differeniate between 3x OBSP-28K-BR-T buttons (Red, Blue and Pink), which are flat. (see [Accelerometer](https://github.com/limyz/573controller/wiki/DIY-Guitar#accelerometer))
+
+## Pick
+For pick sensing, the guitar uses 2x EE-SX3239-P2 photosensors, one for up and other for down sensing. This is done by a single piece of metal (attached to the pick) blocking the sensors.
+
+<img src="https://github.com/limyz/573controller/blob/master/images/573_pick.jpeg" width="500">
+
+The pick assembly is cast in solid steel. It houses four springs to return the pick to its neutral position and has a screw to hold it in place. Additionally, it has a plastic block supported by 3x screws to limit the movement of the pick.
+
+## Additional Parts
+Older GuitarFreaks/Gitadora guitar controllers for use with the deluxe (DX) machines additionally include a knob (6-position rotary switch for Effects Selection) and a 12V motor (Tsukasa TG-87A for vibration). These parts were omitted on guitars with standard (SD) or white machines.
 
 <img src="https://github.com/limyz/573controller/blob/master/images/573_tg87a.jpeg" width="500">
+
+To connect the TG-87A, simply use a 2N2222/BC337 transistor or a MOSFET (IRLZ34N), together with a fly-back diode (1N4001). According to Tsukasa's TG-87 datasheet, its rated current of 250mA is far below the 2N2222/BC337's rating of 800mA, making it suitable.
+
+As the Arduino Micro does not supply 12V, use a boost converter to step up 5V to 12V. Keep in mind that the maximum current draw from a USB 2.0 port is 500mA and is sufficient to power all the components in the guitar with or without the motor.
+
+## Putting it all together
+<img src="https://github.com/limyz/573controller/blob/master/images/gfArduinoPinouts.png" width="500">
+
+Identify all pinouts and simply connect them directly to the Arduino. If you are using code from my repository, ensure to follow all described pinouts. The finished product can simply rely on dupoint or jumper wires. 
+
+<img src="https://github.com/limyz/573controller/blob/master/images/573_completed_micro.jpeg" width="500">
 
 ## Part Numbers
 
