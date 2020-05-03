@@ -1,6 +1,6 @@
 # Building your guitar controller
 ## Introduction
-If you somehow ended up here, I hope you find this project useful. This wiki documents information not readily found on the Internet and attempts at some reverse engineering work done on Konami's music video game peripheral, the guitar used on _GuitarFreaks XG_ or _GITADORA_ series.
+If you somehow ended up here, I hope you find this project useful. This wiki documents information not readily found on the Internet and attempts at some reverse engineering work done on Konami's arcade music video game peripheral, the guitar used on _GuitarFreaks XG_ or _GITADORA_ series.
 
 If you obtained the guitar directly off the machine, the wiring harness and the logic PCB can be safely omitted. It's solely used for interfacing with actual machines and is no longer required if you are interfacing the guitar with the PC as a game controller. I first twitted this board's existence in December 2018.
 
