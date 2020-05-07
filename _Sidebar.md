@@ -1,7 +1,7 @@
 ### [Home](https://github.com/limyz/573controller/wiki)
 
 ---
-### [Frequency Asked Questions](https://github.com/limyz/573controller/wiki/FAQs)
+### [Frequently Asked Questions](https://github.com/limyz/573controller/wiki/FAQs)
 
 ---
 ### [DIY Guitar](https://github.com/limyz/573controller/wiki/DIY-Guitar#building-your-guitar-controller)
