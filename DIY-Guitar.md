@@ -71,4 +71,47 @@ Identify all pinouts and simply connect them directly to the Arduino. If you are
 
 ## Measurements
 
-Coming soon
+<img src="https://github.com/limyz/573controller/blob/master/images/573_guitars.jpg" width="500">
+
+| Description | Length (cm) |
+| ----------- | ----------- |
+| Total Length | 78.5cm |
+| Scale Length | 49cm |
+| Headstock | 17cm |
+
+### Neck
+
+| Description | Length (cm) |
+| ----------- | ----------- |
+| Length | 53.7cm |
+| Top Width | 4.2cm |
+| Bottom width | 5cm |
+| Thickness | 3cm |
+| Distance off ground | 3cm |
+
+
+### Buttons
+
+| Description | Length (cm) |
+| ----------- | ----------- |
+| Length of 5 buttons | 11.8cm |
+| Button Size | 1.8cm * 2.5cm |
+| Gap between Buttons | 0.8cm |
+
+### Neck to Body
+
+| Description | Length (cm) |
+| ----------- | ----------- |
+| 1st Button to Pick | 40cm |
+| 5th Button to Pick | 28.2cm |
+
+### Body
+
+| Description | Length (cm) |
+| ----------- | ----------- |
+| Upper Bout Width | 21cm |
+| Body Waist Width | 17cm |
+| Lower Bout Width | 25cm |
+| Length | 36cm |
+| Bout Depth | 5cm |
+| Pick Size | 8cm * 3.2cm |
