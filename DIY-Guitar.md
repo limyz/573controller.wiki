@@ -13,7 +13,7 @@ The actual guitar uses a _LIS3LV02DL_ accelerometer via I2C to obtain its positi
 
 <img src="https://github.com/limyz/573controller/blob/master/images/573_neck.jpeg" width="500">
 
-Do note that _GuitarFreaks XG_ uses all 3-axis to determine if the guitar is pointing towards the screen during gameplay. [This functionality is removed after _GuitarFreaks XG3_](https://bemaniwiki.com/index.php?GITADORA#v4090da7), despite the test menu reflecting the Z-axis in its latest iteration of _GITADORA_ (NEX+AGE as of writing).
+Do note that _GuitarFreaks XG_ uses all 3-axis to determine if the guitar is pointing towards a particular direction during gameplay. [However, the Z-axis functionality is removed after _GuitarFreaks XG3_](https://bemaniwiki.com/index.php?GITADORA#v4090da7), despite the test menu reflecting it in its latest iteration of _GITADORA_ (NEX+AGE as of writing).
 
 <img src="https://github.com/limyz/573controller/blob/master/images/573_lis3lv02dl.jpeg" width="500">
 
