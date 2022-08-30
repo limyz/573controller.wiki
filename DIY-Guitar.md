@@ -22,7 +22,7 @@ To utilise them, connect both the SDA and SDL lines listed in the **CN3** connec
 ## Buttons
 <img src="https://github.com/limyz/573controller/blob/master/images/573_buttons_rear.jpeg" width="500">
 
-Buttons are custom parts from Sanwa and are made to order by Konami. They are not available for purchase publicly. For an alternative replacement, Cherry or Kailh red switches best replicate this part. 2x Sanwa's OBSP-28K-BR-F buttons (Green and Yellow) have elevated grooves to differeniate between 3x OBSP-28K-BR-T buttons (Red, Blue and Pink), which are flat. (see [Accelerometer](https://github.com/limyz/573controller/wiki/DIY-Guitar#accelerometer))
+Buttons are [Sanwa's SW-68CAU](https://item.rakuten.co.jp/sanwadenshi/button_0002/). For an alternative replacement, Cherry or Kailh red switches best replicate this part. 2x Sanwa's OBSP-28K-BR-F buttons (Green and Yellow) have elevated grooves to differeniate between 3x OBSP-28K-BR-T buttons (Red, Blue and Pink), which are flat. (see [Accelerometer](https://github.com/limyz/573controller/wiki/DIY-Guitar#accelerometer))
 
 To rewire them on the actual controller, follow the **CN3** connector pinouts as shown below.
 
